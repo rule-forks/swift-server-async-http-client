@@ -1,3 +1,11 @@
+# swift-server-async-http-client
+
+A fork of [swift-server/async-http-client](https://github.com/swift-server/async-http-client), not finished: its code is still the original's. Not affiliated with swift-server.
+
+The original is the work of swift-server, under the Apache 2.0 licence (`LICENSE.txt` and `NOTICE.txt`), and is available at the link above. Take the original until this fork is finished.
+
+## The original's README
+
 # AsyncHTTPClient
 This package provides an HTTP Client library built on top of SwiftNIO.
 
