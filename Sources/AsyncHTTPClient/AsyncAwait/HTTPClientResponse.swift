@@ -11,6 +11,7 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 //===----------------------------------------------------------------------===//
+// Changed by rule-forks: HTTPClientResponse.Body.AsyncIterator.next() is not @inlinable.
 
 import NIOCore
 import NIOHTTP1
@@ -133,7 +134,7 @@ extension HTTPClientResponse {
                 self.storage = storage
             }
 
-            @inlinable public mutating func next() async throws -> ByteBuffer? {
+            public mutating func next() async throws -> ByteBuffer? {
                 try await self.storage.next()
             }
         }
